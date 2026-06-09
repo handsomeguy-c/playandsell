@@ -1,16 +1,16 @@
 package cn.bugstack.test.domain.strategy;
 
-import cn.bugstack.domain.strategy.model.entity.RaffleAwardEntity;
-import cn.bugstack.domain.strategy.model.entity.RaffleFactorEntity;
-import cn.bugstack.domain.strategy.model.valobj.RuleWeightVO;
-import cn.bugstack.domain.strategy.model.valobj.StrategyAwardStockKeyVO;
-import cn.bugstack.domain.strategy.service.IRaffleRule;
-import cn.bugstack.domain.strategy.service.IRaffleStock;
-import cn.bugstack.domain.strategy.service.IRaffleStrategy;
-import cn.bugstack.domain.strategy.service.armory.IStrategyArmory;
-import cn.bugstack.domain.strategy.service.rule.chain.impl.RuleWeightLogicChain;
-import cn.bugstack.domain.strategy.service.rule.tree.impl.RuleLockLogicTreeNode;
-import cn.bugstack.types.common.Constants;
+import cn.bugstack.model.entity.strategy.RaffleAwardEntity;
+import cn.bugstack.model.entity.strategy.RaffleFactorEntity;
+import cn.bugstack.model.vo.strategy.RuleWeightVO;
+import cn.bugstack.model.vo.strategy.StrategyAwardStockKeyVO;
+import cn.bugstack.service.strategy.IRaffleRule;
+import cn.bugstack.service.strategy.IRaffleStock;
+import cn.bugstack.service.strategy.IRaffleStrategy;
+import cn.bugstack.service.strategy.armory.IStrategyArmory;
+import cn.bugstack.service.strategy.rule.chain.impl.RuleWeightLogicChain;
+import cn.bugstack.service.strategy.rule.tree.impl.RuleLockLogicTreeNode;
+import cn.bugstack.common.Constants;
 import com.alibaba.fastjson.JSON;
 import lombok.extern.slf4j.Slf4j;
 import org.junit.Before;

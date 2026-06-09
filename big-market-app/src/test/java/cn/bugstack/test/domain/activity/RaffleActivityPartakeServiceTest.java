@@ -1,8 +1,8 @@
 package cn.bugstack.test.domain.activity;
 
-import cn.bugstack.domain.activity.model.entity.PartakeRaffleActivityEntity;
-import cn.bugstack.domain.activity.model.entity.UserRaffleOrderEntity;
-import cn.bugstack.domain.activity.service.IRaffleActivityPartakeService;
+import cn.bugstack.model.entity.activity.PartakeRaffleActivityEntity;
+import cn.bugstack.model.entity.activity.UserRaffleOrderEntity;
+import cn.bugstack.service.activity.IRaffleActivityPartakeService;
 import com.alibaba.fastjson.JSON;
 import lombok.extern.slf4j.Slf4j;
 import org.junit.Test;

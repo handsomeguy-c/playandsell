@@ -1,11 +1,11 @@
 package cn.bugstack.test.domain.activity;
 
-import cn.bugstack.domain.activity.model.entity.SkuRechargeEntity;
-import cn.bugstack.domain.activity.model.entity.UnpaidActivityOrderEntity;
-import cn.bugstack.domain.activity.model.valobj.OrderTradeTypeVO;
-import cn.bugstack.domain.activity.service.IRaffleActivityAccountQuotaService;
-import cn.bugstack.domain.activity.service.armory.IActivityArmory;
-import cn.bugstack.types.exception.AppException;
+import cn.bugstack.model.entity.activity.SkuRechargeEntity;
+import cn.bugstack.model.entity.activity.UnpaidActivityOrderEntity;
+import cn.bugstack.model.vo.activity.OrderTradeTypeVO;
+import cn.bugstack.service.activity.IRaffleActivityAccountQuotaService;
+import cn.bugstack.service.activity.armory.IActivityArmory;
+import cn.bugstack.common.AppException;
 import com.alibaba.fastjson2.JSON;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.lang3.RandomStringUtils;

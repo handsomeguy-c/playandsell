@@ -1,9 +1,9 @@
 package cn.bugstack.test.domain.rebate;
 
-import cn.bugstack.domain.activity.service.armory.IActivityArmory;
-import cn.bugstack.domain.rebate.model.entity.BehaviorEntity;
-import cn.bugstack.domain.rebate.model.valobj.BehaviorTypeVO;
-import cn.bugstack.domain.rebate.service.IBehaviorRebateService;
+import cn.bugstack.service.activity.armory.IActivityArmory;
+import cn.bugstack.model.entity.rebate.BehaviorEntity;
+import cn.bugstack.model.vo.rebate.BehaviorTypeVO;
+import cn.bugstack.service.rebate.IBehaviorRebateService;
 import com.alibaba.fastjson2.JSON;
 import lombok.extern.slf4j.Slf4j;
 import org.junit.Before;

@@ -1,6 +1,6 @@
 package cn.bugstack.test;
 
-import cn.bugstack.trigger.api.dto.RaffleAwardListRequestDTO;
+import cn.bugstack.model.dto.RaffleAwardListRequestDTO;
 import com.alibaba.fastjson2.JSON;
 import lombok.extern.slf4j.Slf4j;
 import org.junit.Test;

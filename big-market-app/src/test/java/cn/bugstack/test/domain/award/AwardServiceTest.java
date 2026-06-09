@@ -1,9 +1,9 @@
 package cn.bugstack.test.domain.award;
 
-import cn.bugstack.domain.award.model.entity.DistributeAwardEntity;
-import cn.bugstack.domain.award.model.entity.UserAwardRecordEntity;
-import cn.bugstack.domain.award.model.valobj.AwardStateVO;
-import cn.bugstack.domain.award.service.IAwardService;
+import cn.bugstack.model.entity.award.DistributeAwardEntity;
+import cn.bugstack.model.entity.award.UserAwardRecordEntity;
+import cn.bugstack.model.vo.award.AwardStateVO;
+import cn.bugstack.service.award.IAwardService;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.lang3.RandomStringUtils;
 import org.junit.Test;

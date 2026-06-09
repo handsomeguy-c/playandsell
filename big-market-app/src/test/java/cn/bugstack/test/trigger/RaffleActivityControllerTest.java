@@ -1,8 +1,8 @@
 package cn.bugstack.test.trigger;
 
-import cn.bugstack.trigger.api.IRaffleActivityService;
-import cn.bugstack.trigger.api.dto.*;
-import cn.bugstack.types.model.Response;
+import cn.bugstack.controller.RaffleActivityController;
+import cn.bugstack.model.dto.*;
+import cn.bugstack.model.Response;
 import com.alibaba.fastjson.JSON;
 import lombok.extern.slf4j.Slf4j;
 import org.junit.Test;
@@ -26,7 +26,7 @@ import java.util.concurrent.CountDownLatch;
 public class RaffleActivityControllerTest {
 
     @Resource
-    private IRaffleActivityService raffleActivityService;
+    private RaffleActivityController raffleActivityService;
 
     @Test
     public void test_armory() {

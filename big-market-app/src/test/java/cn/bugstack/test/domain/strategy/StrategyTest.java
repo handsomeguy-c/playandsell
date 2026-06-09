@@ -1,8 +1,8 @@
 package cn.bugstack.test.domain.strategy;
 
-import cn.bugstack.domain.strategy.service.armory.IStrategyArmory;
-import cn.bugstack.domain.strategy.service.armory.IStrategyDispatch;
-import cn.bugstack.infrastructure.persistent.redis.IRedisService;
+import cn.bugstack.service.strategy.armory.IStrategyArmory;
+import cn.bugstack.service.strategy.armory.IStrategyDispatch;
+import cn.bugstack.common.redis.IRedisService;
 import lombok.extern.slf4j.Slf4j;
 import org.junit.Before;
 import org.junit.Test;
